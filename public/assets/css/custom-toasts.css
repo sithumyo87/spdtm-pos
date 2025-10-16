@@ -1,0 +1,22 @@
+
+
+/* Highly specific rules to ensure override */
+body .toastify.success {
+    background: linear-gradient(to right, #4CAF50, #8BC34A) !important; /* !important is a last resort, but useful for testing overrides */
+    color: #ffffff !important;
+}
+
+body .toastify.danger {
+    background: linear-gradient(to right, #f44336, #ef5350) !important;
+    color: #ffffff !important;
+}
+
+body .toastify.warning {
+    background: linear-gradient(to right, #FFC107, #FFEB3B) !important;
+    color: #333333 !important;
+}
+
+body .toastify.info {
+    background: linear-gradient(to right, #2196F3, #64B5F6) !important;
+    color: #ffffff !important;
+}
